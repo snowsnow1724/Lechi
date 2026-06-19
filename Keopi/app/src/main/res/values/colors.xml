@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="negro">#000000</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="fondo">#E7CAAA</color>
+    <color name="azul">#4F7EA4</color>
+    <color name="tinto">#501006</color>
+    <color name="toolbar">#981E0B</color>
+</resources>

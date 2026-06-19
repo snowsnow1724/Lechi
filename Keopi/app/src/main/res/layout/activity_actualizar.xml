@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Actualizar"
+    android:background="@color/fondo">
+
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/toolbar"
+        />
+
+    <TextView
+        android:id="@+id/tvMarca"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="Marca:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/tinto"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintHorizontal_bias="0.06"
+        app:layout_constraintVertical_bias="0.09" />
+
+    <EditText
+        android:id="@+id/marca1"
+        android:layout_width="190dp"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/negro"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.073"
+        app:layout_constraintHorizontal_bias="0.93"/>
+
+    <TextView
+        android:id="@+id/tvPais"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="País:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/tinto"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintHorizontal_bias="0.06"
+        app:layout_constraintVertical_bias="0.18" />
+
+    <EditText
+        android:id="@+id/pais1"
+        android:layout_width="190dp"
+        android:textColor="@color/negro"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.168"
+        app:layout_constraintHorizontal_bias="0.93"/>
+
+    <TextView
+        android:id="@+id/tvEmpresa"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="Empresa:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/tinto"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintHorizontal_bias="0.06"
+        app:layout_constraintVertical_bias="0.27" />
+
+    <EditText
+        android:id="@+id/empresa1"
+        android:layout_width="190dp"
+        android:layout_height="wrap_content"
+        android:textColor="@color/negro"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.263"
+        app:layout_constraintHorizontal_bias="0.93" />
+
+    <TextView
+        android:id="@+id/tvTel"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="Teléfono:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/tinto"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintHorizontal_bias="0.06"
+        app:layout_constraintVertical_bias="0.36" />
+
+    <EditText
+        android:id="@+id/telefono1"
+        android:inputType="phone"
+        android:layout_width="190dp"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/negro"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.358"
+        app:layout_constraintHorizontal_bias="0.93"/>
+
+    <TextView
+        android:id="@+id/tvTipo"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="Tipo:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/tinto"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintHorizontal_bias="0.06"
+        app:layout_constraintVertical_bias="0.45" />
+
+    <Spinner
+        android:id="@+id/tipo1"
+        android:layout_width="190dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.453"
+        app:layout_constraintHorizontal_bias="0.93"/>
+
+    <TextView
+        android:id="@+id/tvNivel"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="Nivel:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/tinto"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintHorizontal_bias="0.06"
+        app:layout_constraintVertical_bias="0.54" />
+
+    <Spinner
+        android:id="@+id/nivel1"
+        android:layout_width="190dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.540"
+        app:layout_constraintHorizontal_bias="0.93" />
+
+    <TextView
+        android:id="@+id/tvInt"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="Intensidad:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/tinto"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintHorizontal_bias="0.06"
+        app:layout_constraintVertical_bias="0.63" />
+
+    <Spinner
+        android:id="@+id/intensidad1"
+        android:layout_width="190dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.630"
+        app:layout_constraintHorizontal_bias="0.93"/>
+
+    <TextView
+        android:id="@+id/tvPeso"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="Peso:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/tinto"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintHorizontal_bias="0.06"
+        app:layout_constraintVertical_bias="0.72" />
+
+    <Spinner
+        android:id="@+id/peso1"
+        android:layout_width="190dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.720"
+        app:layout_constraintHorizontal_bias="0.93"/>
+
+    <TextView
+        android:id="@+id/tvPres"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="Presentación:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/tinto"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintHorizontal_bias="0.06"
+        app:layout_constraintVertical_bias="0.81" />
+
+    <Spinner
+        android:id="@+id/presentacion1"
+        android:layout_width="190dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.810"
+        app:layout_constraintHorizontal_bias="0.93"/>
+
+    <TextView
+        android:id="@+id/tvPrecio"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:text="Precio:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/tinto"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintHorizontal_bias="0.06"
+        app:layout_constraintVertical_bias="0.90" />
+
+    <EditText
+        android:id="@+id/precio1"
+        android:inputType="numberDecimal"
+        android:layout_width="190dp"
+        android:layout_height="wrap_content"
+        android:textColor="@color/negro"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.910"
+        app:layout_constraintHorizontal_bias="0.93"/>
+
+    <Button
+        android:id="@+id/actualiza"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/toolbar"
+        android:text="Actualizar"
+        android:textColor="@color/azul"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.480"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.991" />
+
+    <Button
+        android:id="@+id/Sig"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/toolbar"
+        android:text="Sig."
+        android:textColor="@color/azul"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.982"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.991" />
+
+    <Button
+        android:id="@+id/Ant"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/toolbar"
+        android:text="Ant."
+        android:textColor="@color/azul"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.991" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
